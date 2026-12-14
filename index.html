@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b60a3a">
+  <meta name="description" content="Bảng vinh danh Nhà sáng tạo TikTok Shop – Mini-Ranking. Tra cứu thứ hạng và Coupon quảng bá Video.">
+  <title>Vinh danh Nhà sáng tạo | Mini-Ranking</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="snowfield" aria-hidden="true"></div>
+  <main class="site">
+    <header class="hero">
+      <h1 class="sr-only">Mini-Ranking – Vinh danh Nhà sáng tạo TikTok Shop</h1>
+      <img class="hero-image" src="assets/hero.webp" width="1086" height="306" alt="TikTok Shop – Mini-Ranking – Vinh danh Nhà sáng tạo. Mascot Noel cầm cúp vàng.">
+      <div class="hero-meta"><span id="group-name"></span><span class="meta-dot" aria-hidden="true"></span><span id="period"></span></div>
+    </header>
+
+    <section class="panel top-panel" aria-labelledby="top-heading">
+      <h2 class="ribbon" id="top-heading"><span aria-hidden="true">👑</span> TOP 5 XUẤT SẮC</h2>
+      <div class="top-list" id="top-list"></div>
+    </section>
+
+    <section class="panel ranking-panel" aria-labelledby="rank-heading">
+      <h2 class="ribbon" id="rank-heading"><span aria-hidden="true">🏆</span> BẢNG XẾP HẠNG TOP 100</h2>
+      <form class="search" id="search-form" role="search">
+        <label class="sr-only" for="search">Tên tài khoản TikTok</label>
+        <div class="search-input">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="search" type="search" placeholder="Nhập tên tài khoản TikTok..." autocomplete="off" spellcheck="false">
+        </div>
+        <button type="submit" class="search-btn">Tra cứu</button>
+      </form>
+      <div class="table-meta"><span id="results-info" role="status" aria-live="polite"></span><button id="clear-search" type="button" class="text-btn" hidden>Xem tất cả</button></div>
+      <div class="table-wrap" aria-label="Danh sách nhà sáng tạo nhận thưởng" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">#</th><th scope="col">Tên tài khoản TikTok</th><th scope="col">Phần thưởng</th></tr></thead>
+          <tbody id="ranking-list"></tbody>
+        </table>
+        <div class="empty" id="empty" hidden>Không tìm thấy tên tài khoản trong bảng vinh danh. Hãy kiểm tra lại chính tả hoặc thử tìm theo một phần tên TikTok.</div>
+      </div>
+      <div class="more-wrap"><button type="button" id="show-more" class="more-btn">Xem thêm thứ hạng <span aria-hidden="true">↓</span></button></div>
+    </section>
+
+    <section class="panel rewards-panel" aria-labelledby="rewards-heading">
+      <h2 class="ribbon" id="rewards-heading"><span aria-hidden="true">🎁</span> CƠ CẤU GIẢI THƯỞNG</h2>
+      <div id="reward-grid" class="reward-grid"></div>
+      <div class="notes">
+        <h3><span aria-hidden="true">ℹ</span> LƯU Ý</h3>
+        <ul><li>Kết quả được ghi nhận dựa trên điều kiện của chương trình.</li><li>Phần thưởng là Coupon quảng bá Video trên TikTok Shop.</li></ul>
+      </div>
+    </section>
+    <footer class="footer"><span aria-hidden="true">❄</span><div><strong>TikTok Shop</strong><span>Creator Community VN</span></div><span aria-hidden="true">❄</span></footer>
+  </main>
+  <noscript><p class="noscript">Vui lòng bật JavaScript để xem bảng vinh danh.</p></noscript>
+</body>
+</html>
