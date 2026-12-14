@@ -3,36 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#b60a3a">
+  <meta name="theme-color" content="#8e1d4b">
   <meta name="description" content="Bảng vinh danh Nhà sáng tạo TikTok Shop – Mini-Ranking. Tra cứu thứ hạng và Coupon quảng bá Video.">
   <title>Vinh danh Nhà sáng tạo | Mini-Ranking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="snowfield" aria-hidden="true"></div>
+  <div class="night" aria-hidden="true">
+    <div class="aurora aurora--violet"></div>
+    <div class="aurora aurora--rose"></div>
+    <div class="starfield"></div>
+    <div class="snowfield" id="snowfield"></div>
+  </div>
+
   <main class="site">
     <header class="hero">
       <h1 class="sr-only">Mini-Ranking – Vinh danh Nhà sáng tạo TikTok Shop</h1>
       <img class="hero-image" src="assets/hero.webp" width="1086" height="306" alt="TikTok Shop – Mini-Ranking – Vinh danh Nhà sáng tạo. Mascot Noel cầm cúp vàng.">
-      <div class="hero-meta"><span id="group-name"></span><span class="meta-dot" aria-hidden="true"></span><span id="period"></span></div>
+      <div class="hero-meta">
+        <span class="meta-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2.2l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17l-5.8 3.1 1.1-6.5L2.6 9l6.5-.9L12 2.2z" fill="currentColor"/></svg>
+        </span>
+        <span id="group-name"></span>
+        <span class="meta-dot" aria-hidden="true"></span>
+        <span id="period"></span>
+      </div>
     </header>
 
     <section class="panel top-panel" aria-labelledby="top-heading">
-      <h2 class="ribbon" id="top-heading"><span aria-hidden="true">👑</span> TOP 5 XUẤT SẮC</h2>
+      <span class="corner corner--tl" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l1.8 5.6L19.5 9l-4.6 3.4 1.7 5.7L12 14.8 7.4 18.1l1.7-5.7L4.5 9l5.7-1.4L12 2z" fill="currentColor"/></svg>
+      </span>
+      <span class="corner corner--br" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l1.8 5.6L19.5 9l-4.6 3.4 1.7 5.7L12 14.8 7.4 18.1l1.7-5.7L4.5 9l5.7-1.4L12 2z" fill="currentColor"/></svg>
+      </span>
+      <h2 class="ribbon" id="top-heading">
+        <span class="ribbon-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8.5l3-4.2h12l3 4.2-9 12.3L3 8.5zm2.2-1h13.6l-1.5-2.2H6.7L5.2 7.5zM12 18l6.8-9.3H5.2L12 18z" fill="currentColor"/><path d="M12 7.2l1.1 2.3 2.6.3-1.9 1.8.5 2.5-2.3-1.2-2.3 1.2.5-2.5-1.9-1.8 2.6-.3L12 7.2z" fill="currentColor"/></svg></span>
+        <span class="ribbon-text">TOP 5 XUẤT SẮC</span>
+      </h2>
       <div class="top-list" id="top-list"></div>
     </section>
 
     <section class="panel ranking-panel" aria-labelledby="rank-heading">
-      <h2 class="ribbon" id="rank-heading"><span aria-hidden="true">🏆</span> BẢNG XẾP HẠNG TOP 100</h2>
+      <span class="corner corner--tl" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l1.8 5.6L19.5 9l-4.6 3.4 1.7 5.7L12 14.8 7.4 18.1l1.7-5.7L4.5 9l5.7-1.4L12 2z" fill="currentColor"/></svg>
+      </span>
+      <span class="corner corner--br" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l1.8 5.6L19.5 9l-4.6 3.4 1.7 5.7L12 14.8 7.4 18.1l1.7-5.7L4.5 9l5.7-1.4L12 2z" fill="currentColor"/></svg>
+      </span>
+      <h2 class="ribbon ribbon--cup" id="rank-heading">
+        <span class="ribbon-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v2h3v2.2c0 2.4-1.8 4.3-4.1 4.6-.7 1.5-2.1 2.6-3.9 2.9V18h4v2H8v-2h4v-2.3c-1.8-.3-3.2-1.4-3.9-2.9C5.8 12.5 4 10.6 4 8.2V6h3V4zm10 4h1.9v.2c0 1.2-.8 2.3-1.9 2.6V8zM7 8v2.8C5.9 10.5 5.1 9.4 5.1 8.2V8H7z" fill="currentColor"/></svg></span>
+        <span class="ribbon-text">BẢNG XẾP HẠNG TOP 100</span>
+      </h2>
       <form class="search" id="search-form" role="search">
         <label class="sr-only" for="search">Tên tài khoản TikTok</label>
         <div class="search-input">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
           <input id="search" type="search" placeholder="Nhập tên tài khoản TikTok..." autocomplete="off" spellcheck="false">
         </div>
-        <button type="submit" class="search-btn">Tra cứu</button>
+        <button type="submit" class="btn-primary">Tra cứu</button>
       </form>
       <div class="table-meta"><span id="results-info" role="status" aria-live="polite"></span><button id="clear-search" type="button" class="text-btn" hidden>Xem tất cả</button></div>
       <div class="table-wrap" aria-label="Danh sách nhà sáng tạo nhận thưởng" tabindex="0">
@@ -42,18 +76,32 @@
         </table>
         <div class="empty" id="empty" hidden>Không tìm thấy tên tài khoản trong bảng vinh danh. Hãy kiểm tra lại chính tả hoặc thử tìm theo một phần tên TikTok.</div>
       </div>
-      <div class="more-wrap"><button type="button" id="show-more" class="more-btn">Xem thêm thứ hạng <span aria-hidden="true">↓</span></button></div>
+      <div class="more-wrap"><button type="button" id="show-more" class="btn-ghost">Xem thêm thứ hạng <span class="arrow" aria-hidden="true">↓</span></button></div>
     </section>
 
     <section class="panel rewards-panel" aria-labelledby="rewards-heading">
-      <h2 class="ribbon" id="rewards-heading"><span aria-hidden="true">🎁</span> CƠ CẤU GIẢI THƯỞNG</h2>
+      <span class="corner corner--tl" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l1.8 5.6L19.5 9l-4.6 3.4 1.7 5.7L12 14.8 7.4 18.1l1.7-5.7L4.5 9l5.7-1.4L12 2z" fill="currentColor"/></svg>
+      </span>
+      <span class="corner corner--br" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l1.8 5.6L19.5 9l-4.6 3.4 1.7 5.7L12 14.8 7.4 18.1l1.7-5.7L4.5 9l5.7-1.4L12 2z" fill="currentColor"/></svg>
+      </span>
+      <h2 class="ribbon ribbon--gift" id="rewards-heading">
+        <span class="ribbon-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5.2c-.4-1.2-1.4-2-2.6-2-1 0-1.7.8-1.7 1.7 0 1 1.3 2 4.3 2.6 3-.6 4.3-1.6 4.3-2.6 0-.9-.7-1.7-1.7-1.7-1.2 0-2.2.8-2.6 2zM4 8h16v3h-1v10H5V11H4V8zm3 3v8h4v-8H7zm6 0v8h4v-8h-4z" fill="currentColor"/></svg></span>
+        <span class="ribbon-text">CƠ CẤU GIẢI THƯỞNG</span>
+      </h2>
       <div id="reward-grid" class="reward-grid"></div>
       <div class="notes">
-        <h3><span aria-hidden="true">ℹ</span> LƯU Ý</h3>
-        <ul><li>Kết quả được ghi nhận dựa trên điều kiện của chương trình.</li><li>Phần thưởng là Coupon quảng bá Video trên TikTok Shop.</li></ul>
+        <h3><span aria-hidden="true">✦</span> LƯU Ý</h3>
+        <ul><li>Kết quả được ghi nhận dựa trên số lượng video và doanh thu theo điều kiện chương trình.</li><li>Phần thưởng là Coupon quảng bá Video trên TikTok Shop.</li></ul>
       </div>
     </section>
-    <footer class="footer"><span aria-hidden="true">❄</span><div><strong>TikTok Shop</strong><span>Creator Community VN</span></div><span aria-hidden="true">❄</span></footer>
+
+    <footer class="footer">
+      <span class="footer-flake" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.2 6.5l15.6 11M19.8 6.5L4.2 17.5M12 2l-1.8 2.2L12 6.4l1.8-2.2L12 2zm0 11.2l-1.8 2.2L12 17.6l1.8-2.2L12 13.2zM4.2 6.5l.3 2.8 2.6-1-2.9-1.8zm15.6 11l-.3-2.8-2.6 1 2.9 1.8zM19.8 6.5l-2.9 1.8 2.6 1 .3-2.8zM4.2 17.5l2.9-1.8-2.6-1-.3 2.8z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></span>
+      <div><strong>TikTok Shop</strong><span>Creator Community VN</span></div>
+      <span class="footer-flake" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.2 6.5l15.6 11M19.8 6.5L4.2 17.5M12 2l-1.8 2.2L12 6.4l1.8-2.2L12 2zm0 11.2l-1.8 2.2L12 17.6l1.8-2.2L12 13.2zM4.2 6.5l.3 2.8 2.6-1-2.9-1.8zm15.6 11l-.3-2.8-2.6 1 2.9 1.8zM19.8 6.5l-2.9 1.8 2.6 1 .3-2.8zM4.2 17.5l2.9-1.8-2.6-1-.3 2.8z" stroke="currentColor" fill="none" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+    </footer>
   </main>
   <noscript><p class="noscript">Vui lòng bật JavaScript để xem bảng vinh danh.</p></noscript>
 </body>
